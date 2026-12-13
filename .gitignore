@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.csv
+sales_cleaned_parquet/
+employee_script_output/
+.DS_Store
